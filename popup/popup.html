@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4399 Flash 畅玩助手</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <img src="../icons/icon48.png" alt="Logo" class="logo" />
+        <div>
+          <h1>4399 Flash 畅玩助手</h1>
+          <p class="subtitle">Ruffle 引擎 · 免 IE · 永久可用</p>
+        </div>
+      </div>
+      <label class="switch" title="启用/禁用插件">
+        <input type="checkbox" id="toggle-enabled" checked />
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <section class="card status-card">
+      <div class="status-row">
+        <span class="label">当前页面</span>
+        <span id="status-badge" class="badge badge-idle">检测中...</span>
+      </div>
+      <div id="game-title" class="game-title">请在 4399.com 打开任意游戏页面</div>
+      <div id="action-grid" class="action-grid hidden">
+        <button id="btn-fullscreen" type="button" class="btn btn-primary">⛶ 真全屏</button>
+        <button id="btn-replay" type="button" class="btn">↻ 重玩</button>
+        <button id="btn-mute" type="button" class="btn">🔇 静音</button>
+        <a id="btn-download" class="btn hidden" target="_blank" rel="noopener">⬇ 下载 SWF</a>
+      </div>
+    </section>
+
+    <section class="card settings-card">
+      <div class="setting-item">
+        <div>
+          <div class="setting-title">自动跳过游戏介绍页</div>
+          <div class="setting-desc">打开游戏链接直接进入游玩界面</div>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="toggle-autoskip" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="setting-item">
+        <div>
+          <div class="setting-title">显示游戏下方快捷控制栏</div>
+          <div class="setting-desc">在游戏区下方提供全屏/静音/下载按钮</div>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="toggle-toolbar" checked />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="setting-item">
+        <div>
+          <div class="setting-title">中文字体防乱码渲染</div>
+          <div class="setting-desc">使用系统 Canvas 字体修复文字方块问题</div>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="toggle-font" checked />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </section>
+
+    <div id="hint-banner" class="hint hidden">设置已更新，刷新 4399 游戏页面后生效</div>
+
+    <button id="btn-local-player" type="button" class="btn btn-outline btn-block">
+      📂 打开本地 SWF 独立播放器
+    </button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

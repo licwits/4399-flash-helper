@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "priority": 10,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/injected/flashopen-shim.js"
+      }
+    },
+    "condition": {
+      "urlFilter": "/jss/flashopen",
+      "requestDomains": ["4399.com"],
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 10,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "/loadimg/blockflashtip.html",
+      "requestDomains": ["4399.com"],
+      "resourceTypes": ["sub_frame"]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 10,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "/loadimg/noInstallFlashIE.html",
+      "requestDomains": ["4399.com"],
+      "resourceTypes": ["sub_frame"]
+    }
+  },
+  {
+    "id": 4,
+    "priority": 10,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "gameloader2.swf",
+      "requestDomains": ["4399.com"],
+      "resourceTypes": ["object", "xmlhttprequest", "other"]
+    }
+  },
+  {
+    "id": 5,
+    "priority": 10,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "/flash/cell.swf",
+      "requestDomains": ["4399.com"],
+      "resourceTypes": ["object", "xmlhttprequest", "other"]
+    }
+  },
+  {
+    "id": 6,
+    "priority": 10,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "/jss/objtest.swf",
+      "requestDomains": ["4399.com"],
+      "resourceTypes": ["object", "xmlhttprequest", "other"]
+    }
+  },
+  {
+    "id": 7,
+    "priority": 5,
+    "action": {
+      "type": "modifyHeaders",
+      "responseHeaders": [
+        { "header": "Access-Control-Allow-Origin", "operation": "set", "value": "*" },
+        { "header": "Access-Control-Allow-Methods", "operation": "set", "value": "GET, POST, HEAD, OPTIONS" },
+        { "header": "Access-Control-Allow-Headers", "operation": "set", "value": "*" }
+      ]
+    },
+    "condition": {
+      "requestDomains": [
+        "sda.4399.com",
+        "szhong.4399.com",
+        "5054399.com",
+        "img4399.com",
+        "4399.net",
+        "4399pk.com"
+      ],
+      "resourceTypes": ["xmlhttprequest", "other", "object", "media", "image", "sub_frame"]
+    }
+  },
+  {
+    "id": 8,
+    "priority": 6,
+    "action": {
+      "type": "modifyHeaders",
+      "responseHeaders": [
+        { "header": "Access-Control-Allow-Origin", "operation": "set", "value": "*" },
+        { "header": "Access-Control-Allow-Methods", "operation": "set", "value": "GET, HEAD, OPTIONS" }
+      ]
+    },
+    "condition": {
+      "urlFilter": ".swf",
+      "requestDomains": ["4399.com"],
+      "resourceTypes": ["xmlhttprequest", "other", "object"]
+    }
+  },
+  {
+    "id": 9,
+    "priority": 5,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Referer", "operation": "set", "value": "https://www.4399.com/" }
+      ]
+    },
+    "condition": {
+      "requestDomains": ["sda.4399.com", "szhong.4399.com"],
+      "resourceTypes": ["main_frame", "sub_frame", "xmlhttprequest", "object", "other", "media", "image", "script"]
+    }
+  }
+]
