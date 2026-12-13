@@ -38,11 +38,26 @@ git clone https://github.com/licwits/4399-flash-helper.git
 
 ### 在浏览器中加载扩展
 
-#### Microsoft Edge
-1. 在地址栏输入并打开：`edge://extensions/`
-2. 打开页面左下角或右上角的 **“开发人员模式”** 开关。
-3. 点击 **“加载解压缩的扩展”**，选择刚才解压或克隆得到的文件夹。
-4. 直接打开任意 4399 Flash 游戏（例如：<https://www.4399.com/flash/111951_1.htm>）即可开始游玩！
+#### Microsoft Edge（图文步骤）
+1. 点击浏览器右上角 `...` → **扩展** → **管理扩展**（或在地址栏直接输入 `edge://extensions/`）：
+
+   ![打开浏览器的管理扩展](./screenshots/01打开浏览器的【管理扩展】.png)
+
+2. 打开页面左下角（或右上角）的 **“开发人员模式”** 开关：
+
+   ![打开开发人员模式](./screenshots/02打开【开发人员模式】.png)
+
+3. 点击 **“加载解压缩的扩展”**，选择刚才解压或克隆得到的文件夹（注意选择包含 `manifest.json` 的那一层目录）：
+
+   ![点击加载解压缩的扩展并选择文件夹](./screenshots/03点击【加载解压的扩展】，选择对应的文件夹.png)
+
+4. 确认列表里出现 **4399 Flash 畅玩助手** 且右侧开关处于开启状态：
+
+   ![找到并开启插件](./screenshots/04找到并开启插件.png)
+
+5. 直接打开任意 4399 Flash 游戏即可开始游玩：
+
+   ![打开一款游戏并游玩](./screenshots/05打开一款游戏并游玩.png)
 
 #### Google Chrome
 1. 在地址栏输入并打开：`chrome://extensions/`
@@ -65,6 +80,7 @@ git clone https://github.com/licwits/4399-flash-helper.git
 ├── popup/                 # 扩展弹窗界面（开关、状态识别、字体切换）
 ├── player/                # 离线本地 SWF 拖放播放器
 ├── icons/                 # 扩展图标 (16 / 48 / 128)
+├── screenshots/           # 安装步骤图文截图
 └── ruffle/                # 离线打包的 Ruffle 0.8.0 JS + WebAssembly 引擎
 ```
 
